@@ -1,0 +1,15 @@
+create table if not exists kube_pods_auth(
+kube_pods_console_id Integer not null,
+kube_pods_console_owner varchar(255) null,
+active_account char null,
+kube_pods_console_type_id Integer null,
+kube_pods_console_type varchar(255) null,
+kube_pods_console_status varchar(255) null,
+kube_pods_console_description Integer null,
+authorizer_count Integer null,
+auth_country varchar(255) null,
+auth_region_code Integer null,
+exceptions varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint kube_pods_auth_pk primary key(kube_pods_console_id));
